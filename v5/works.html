@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Works | Izzy Benavente</title>
+  <meta name="author" content="Izzy Benavente" />
+  <meta
+    name="description"
+    content="Portfolio of shipped games and projects by Izzy Benavente: Arkheron (Bonfire Studios), Apex Legends (Respawn), Sunset Overdrive (PC Port), Call of Duty: Infinite Warfare, ElemenTerra VR, and more."
+  />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://izzybenavente.com/works.html" />
+  <meta property="og:title" content="Works | Izzy Benavente" />
+  <meta
+    property="og:description"
+    content="Shipped games and projects by Software Engineer Izzy Benavente: Arkheron, Apex Legends, Sunset Overdrive PC, and Call of Duty: Infinite Warfare."
+  />
+  <meta property="og:image" content="https://izzybenavente.com/assets/hero_fall.jpg" />
+
+  <link rel="shortcut icon" href="favicon.ico" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Roboto+Condensed:ital,wght@0,400;0,700;1,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="works">
+  <!-- ======================================================================
+       Header
+       ====================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="site-logo" aria-label="Izzy Benavente Home">
+        <img src="v4/assets/base/img/layout/logos/logo-IB-2.png" alt="IZZY BENAVENTE" />
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">About</a></li>
+          <li><a href="works.html" class="is-active">Works</a></li>
+          <li><a href="assets/resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a></li>
+        </ul>
+      </nav>
+
+      <button
+        type="button"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+    <ul>
+      <li><a href="index.html">About</a></li>
+      <li><a href="works.html" class="is-active">Works</a></li>
+      <li><a href="assets/resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a></li>
+    </ul>
+  </nav>
+
+  <!-- Dark Role Subheader with Sage-Green Accent -->
+  <div class="role-banner">
+    <div class="container">
+      <h1>Software Engineer <span>/</span> Game Developer</h1>
+    </div>
+  </div>
+
+  <main>
+    <!-- ====================================================================
+         Section 1: Shipped Games
+         ==================================================================== -->
+    <section id="shipped" class="works-section has-tower-bg">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Shipped Games</h2>
+          <div class="accent-bar is-centered"></div>
+          <p>Commercial titles shipped across PC, PlayStation, Xbox, and Nintendo Switch.</p>
+        </div>
+
+        <div id="shipped-grid" class="shipped-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 2: Earlier Projects
+         ==================================================================== -->
+    <section id="earlier" class="works-section is-alt has-skyshot-bg">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Earlier Projects</h2>
+          <div class="accent-bar is-centered"></div>
+          <p>Indie games, early internships, and prototype builds from 2013&ndash;2017.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter earlier projects">
+          <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="game">Games</button>
+          <button type="button" class="filter-btn" data-filter="unity">Unity</button>
+          <button type="button" class="filter-btn" data-filter="unreal">Unreal Engine</button>
+          <button type="button" class="filter-btn" data-filter="vr">VR</button>
+          <button type="button" class="filter-btn" data-filter="web">Web</button>
+          <button type="button" class="filter-btn" data-filter="hack">Hackathon</button>
+        </div>
+
+        <div id="earlier-grid" class="earlier-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 3: Hackathon Projects (Clean Light Band)
+         ==================================================================== -->
+    <section id="hackathons" class="hackathons-section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Hackathon Projects</h2>
+          <div class="accent-bar is-centered"></div>
+          <p>
+            I started doing hackathons in 2013 and completed 14 in total. They were a huge part of
+            where I learned rapid prototyping and fell in love with building fun things with friends.
+          </p>
+        </div>
+
+        <div class="hackathon-highlights">
+          <article class="hack-card">
+            <div class="hack-card-award">3rd Place &middot; Facebook Global Hackathon (2017)</div>
+            <h3>Cue</h3>
+            <p>
+              A virtual reality tool designed to surface and address hidden gender bias in the
+              workplace by placing users into scenario-based, immersive VR environments.
+            </p>
+            <div class="hack-card-footer">
+              <span>VR / Unity</span>
+              <a href="https://news.usc.edu/134896/bias-busting-app-from-usc-team-excels-at-facebook-global-hackathon/" target="_blank" rel="noopener noreferrer">
+                USC News &nearr;
+              </a>
+            </div>
+          </article>
+
+          <article class="hack-card">
+            <div class="hack-card-award">3 Awards &middot; TreeHacks @ Stanford (2017)</div>
+            <h3>Artemis</h3>
+            <p>
+              An Amazon Alexa voice experience and analytics dashboard for hands-free meal and
+              nutrition tracking. Won Best Voice UX (Amazon), Best Data Visualization (Qualtrics),
+              and Facebook&rsquo;s Top Choice.
+            </p>
+            <div class="hack-card-footer">
+              <span>Alexa / Chart.js / PHP</span>
+              <a href="https://devpost.com/software/artemis" target="_blank" rel="noopener noreferrer">
+                Devpost &nearr;
+              </a>
+            </div>
+          </article>
+
+          <article class="hack-card">
+            <div class="hack-card-award">Best Data Visualization &middot; TreeHacks (2016)</div>
+            <h3>Echo Chef</h3>
+            <p>
+              Interactive kitchen assistant for Amazon Echo that guides you step-by-step through
+              recipes from your web library while tracking cook times and ingredients.
+            </p>
+            <div class="hack-card-footer">
+              <span>Alexa / Web / PHP</span>
+              <a href="https://devpost.com/software/treehacks2016" target="_blank" rel="noopener noreferrer">
+                Devpost &nearr;
+              </a>
+            </div>
+          </article>
+
+          <article class="hack-card">
+            <div class="hack-card-award">1st in Education &amp; 3rd Overall &middot; AT&amp;T IoT (2013)</div>
+            <h3>Whiteboard Learning</h3>
+            <p>
+              A collaborative web platform built for classroom communities bridging mobile devices
+              and All-in-One PCs.
+            </p>
+            <div class="hack-card-footer">
+              <span>Web / Foundation</span>
+              <a href="#project=whiteboard-learning" data-open-project="whiteboard-learning">
+                View Project &rarr;
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="hack-more-wrap">
+          <button
+            type="button"
+            id="hack-more-toggle"
+            class="btn-square btn-dark-outline"
+            aria-expanded="false"
+            aria-controls="hack-all-list"
+          >
+            Show 6 More Hackathon Builds
+          </button>
+
+          <div id="hack-all-list" class="hack-all-list" hidden>
+            <div class="hack-mini">
+              <div class="hack-mini-head">
+                <h4>FitTV</h4>
+                <span>Android TV Hackathon 2015</span>
+              </div>
+              <p>Android TV fitness app using a Myo gesture armband to count reps and check form.</p>
+            </div>
+
+            <div class="hack-mini">
+              <div class="hack-mini-head">
+                <h4>Parsly</h4>
+                <span>LA Hacks 2015</span>
+              </div>
+              <p>Retrieve essential email info over SMS on 1 bar of 2G data via a PHP polling server and web dashboard.</p>
+            </div>
+
+            <div class="hack-mini">
+              <div class="hack-mini-head">
+                <h4>SMS 911</h4>
+                <span>AT&amp;T Dev Summit 2014</span>
+              </div>
+              <p>Android public-safety app sending contact info, location, and emergency details in three taps.</p>
+            </div>
+
+            <div class="hack-mini">
+              <div class="hack-mini-head">
+                <h4>Project Eli</h4>
+                <span>LA Hacks 2014</span>
+              </div>
+              <p>Life-sized target practice game using real tennis balls, a projector, a webcam hit detector, and Unity.</p>
+            </div>
+
+            <div class="hack-mini">
+              <div class="hack-mini-head">
+                <h4>Envolve</h4>
+                <span>HackSC 2014</span>
+              </div>
+              <p>Campus discussion platform connecting students, faculty, and staff around sustainability initiatives.</p>
+            </div>
+
+            <div class="hack-mini">
+              <div class="hack-mini-head">
+                <h4>Coupinions</h4>
+                <span>Finalist &middot; HackSC 2013</span>
+              </div>
+              <p>Android app where college students vote in quick daily polls to earn instant local coupons.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       Classic 3-Column Footer
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>Quick <span>Links</span></h3>
+          <p>Thanks for making it this far! Check out some of my other stuff on the links below.</p>
+          <ul class="footer-links">
+            <li><a href="index.html">About</a></li>
+            <li><a href="works.html">Works</a></li>
+            <li><a href="assets/resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Latest Works</h3>
+          <div id="footer-works-grid" class="footer-works-grid"></div>
+        </div>
+
+        <div class="footer-col">
+          <h3>Get in Touch</h3>
+          <p>Email and LinkedIn messages are typically the best way to reach me. Please feel welcome to reach out!</p>
+          <div class="footer-socials">
+            <a href="https://www.linkedin.com/in/izzyb" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="LinkedIn" title="LinkedIn">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V23h-4V8zm7.5 0h3.8v2.05h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V23h-4v-7.8c0-1.86-.03-4.25-2.59-4.25-2.59 0-2.99 2.02-2.99 4.11V23h-4V8z"/></svg>
+            </a>
+            <a href="https://steamcommunity.com/id/Mitsukizzy/" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="Steam" title="Steam">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-9.9 8.6l5.3 2.2a2.8 2.8 0 0 1 1.6-.5l2.4-3.5a3.8 3.8 0 1 1 3.8 3.8h-.1l-3.4 2.4a2.8 2.8 0 0 1-5.5.8l-3.7-1.5A10 10 0 1 0 12 2zm3.2 4.9a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4zM9 14.3a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2z"/></svg>
+            </a>
+            <a href="https://psnprofiles.com/Izzy977" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="PSN Profiles" title="PSN Profiles">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.5 4v14.8l3.2 1.1V8.6c0-.8.4-1.3 1-1.1.7.2.9.9.9 1.7v4.4c2.4 1.2 4.3 0 4.3-3.1 0-3.2-1.2-4.6-4.4-5.7L9.5 4zM8.4 15.8l-5.3 1.9c-1.4.5-1.6 1.3-.3 1.7 1.2.4 2.9.4 4.3-.1l1.3-.5v-3zm6.6 1.7l-1.5.5v2.2l4.8-1.7c1.6-.6 1.9-1.5.5-2-1.1-.4-2.5-.4-3.8 0z"/></svg>
+            </a>
+            <a href="https://www.facebook.com/mitsukizzy" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="Facebook" title="Facebook">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+            </a>
+          </div>
+          <ul class="footer-contact-list">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Las Vegas, NV</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:izzybenavente@gmail.com">izzybenavente[at]gmail[dot]com</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        2017&ndash;2026 &copy; Izzy Benavente. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       Project Detail Modal
+       ====================================================================== -->
+  <div id="project-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modal-title">
+    <div class="modal-bar">
+      <span id="modal-counter" class="modal-bar-counter">Project</span>
+      <div class="modal-bar-controls">
+        <button type="button" id="modal-prev" class="modal-ctrl-btn" aria-label="Previous project" title="Previous (Left Arrow)">&lsaquo;</button>
+        <button type="button" id="modal-close" class="modal-ctrl-btn" aria-label="Close project" title="Close (Esc)">&times;</button>
+        <button type="button" id="modal-next" class="modal-ctrl-btn" aria-label="Next project" title="Next (Right Arrow)">&rsaquo;</button>
+      </div>
+    </div>
+    <div class="modal-sheet-scroll" id="modal-scroll">
+      <div id="modal-body" class="modal-sheet"></div>
+    </div>
+  </div>
+
+  <script src="js/projects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
