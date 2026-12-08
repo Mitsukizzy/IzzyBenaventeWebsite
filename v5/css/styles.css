@@ -317,9 +317,19 @@ button {
   bottom: 0;
   width: 54%;
   background-image: url('../assets/hero_fall.jpg');
-  background-size: cover;
-  background-position: 62% 52%;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: max(55vw, 920px) auto;
+  background-position: right min(60px, calc(750px - 41.25vw));
   clip-path: polygon(14% 0, 100% 0, 100% 100%, 0% 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-bg-photo {
+    background-attachment: scroll;
+    background-size: cover;
+    background-position: 62% 58%;
+  }
 }
 
 .hero-bg-photo::after {
@@ -327,6 +337,7 @@ button {
   position: absolute;
   inset: 0;
   background: linear-gradient(90deg, rgba(49, 56, 60, 0.22) 0%, transparent 28%);
+  pointer-events: none;
 }
 
 .hero-content {
