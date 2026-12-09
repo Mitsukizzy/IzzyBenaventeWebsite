@@ -166,7 +166,8 @@
       return `<video src="${escapeHtml(item.src)}" controls playsinline preload="metadata"></video>`;
     }
     if (item.type === 'youtube') {
-      const poster = `https://i.ytimg.com/vi/${encodeURIComponent(item.id)}/maxresdefault.jpg`;
+      const poster =
+        item.poster || `https://i.ytimg.com/vi/${encodeURIComponent(item.id)}/maxresdefault.jpg`;
       const fallback = `https://i.ytimg.com/vi/${encodeURIComponent(item.id)}/hqdefault.jpg`;
       return `
         <button
@@ -176,7 +177,7 @@
           data-video-title="${escapeHtml(title)} - ${escapeHtml(item.label || 'Video')}"
           aria-label="Play ${escapeHtml(title)} ${escapeHtml(item.label || 'video')}"
         >
-          <img src="${poster}" alt="${escapeHtml(title)} - ${escapeHtml(item.label || 'Video')}" onerror="this.onerror=null;this.src='${fallback}';" />
+          <img src="${poster}" alt="${escapeHtml(title)} - ${escapeHtml(item.label || 'Video')}" onload="if(this.naturalWidth<=120&&this.src!=='${fallback}'){this.onload=null;this.src='${fallback}';}" onerror="this.onerror=null;this.src='${fallback}';" />
           <span class="video-facade-overlay">
             <span class="video-play-circle" aria-hidden="true">
               <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
@@ -230,20 +231,72 @@
       ? `<div class="modal-note">${escapeHtml(p.placeholderNote)}</div>`
       : '';
 
-    const contributionsHtml =
-      p.contributions && p.contributions.length > 1
-        ? `<ul class="modal-list">${p.contributions.map((c) => `<li>${escapeHtml(c)}</li>`).join('')}</ul>`
-        : `<p>${escapeHtml((p.contributions && p.contributions[0]) || '')}</p>`;
+    const descParagraphs = Array.isArray(p.description) ? p.description : [p.description];
+    const descriptionHtml = descParagraphs
+      .filter(Boolean)
+      .map((text) => `<p>${escapeHtml(text)}</p>`)
+      .join('');
+
+    let contributionBlocksHtml = '';
+    if (Array.isArray(p.contributionSections)) {
+      contributionBlocksHtml = p.contributionSections
+        .map((sec) => {
+          const parts = [];
+          if (Array.isArray(sec.paragraphs) && sec.paragraphs.length) {
+            parts.push(sec.paragraphs.map((t) => `<p>${escapeHtml(t)}</p>`).join(''));
+          }
+          if (Array.isArray(sec.bullets) && sec.bullets.length) {
+            parts.push(
+              `<ul class="modal-list">${sec.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('')}</ul>`
+            );
+          }
+          if (sec.note) {
+            parts.push(`<p class="modal-block-note">${escapeHtml(sec.note)}</p>`);
+          }
+          return `
+            <div class="modal-block">
+              <h3>Contribution:${sec.role ? ` <span>${escapeHtml(sec.role)}</span>` : ''}</h3>
+              ${parts.join('')}
+            </div>
+          `;
+        })
+        .join('');
+    } else if (Array.isArray(p.contributions) && p.contributions.length) {
+      const inner =
+        p.contributions.length > 1
+          ? `<ul class="modal-list">${p.contributions.map((c) => `<li>${escapeHtml(c)}</li>`).join('')}</ul>`
+          : `<p>${escapeHtml(p.contributions[0])}</p>`;
+      contributionBlocksHtml = `
+        <div class="modal-block">
+          <h3>Contribution: <span>${escapeHtml(p.role)}</span></h3>
+          ${inner}
+        </div>
+      `;
+    }
 
     const awardsHtml =
       p.awards && p.awards.length
         ? `
           <div class="modal-block">
-            <h3>Awards</h3>
+            <h3>${escapeHtml(p.awardsTitle || 'Awards')}</h3>
             <ul class="modal-list">${p.awards.map((a) => `<li>${escapeHtml(a)}</li>`).join('')}</ul>
           </div>
         `
         : '';
+
+    const detailRows =
+      Array.isArray(p.details) && p.details.length
+        ? p.details
+        : [
+            { label: 'Company', value: p.company },
+            { label: 'When', value: p.when },
+            { label: 'Made With', value: p.tech },
+            { label: 'Platforms', value: p.platforms }
+          ].filter((d) => d.value);
+
+    const detailsListHtml = detailRows
+      .map((d) => `<li><strong>${escapeHtml(d.label)}</strong><span>${escapeHtml(d.value)}</span></li>`)
+      .join('');
 
     const linksHtml =
       p.links && p.links.length
@@ -281,7 +334,7 @@
     modalBody.innerHTML = `
       <div class="modal-title-wrap">
         <h2 id="modal-title">${escapeHtml(p.title)}</h2>
-        <p>${escapeHtml(p.subtitle)}</p>
+        ${p.subtitle ? `<p>${escapeHtml(p.subtitle)}</p>` : ''}
       </div>
       ${mediaHtml}
       ${noteHtml}
@@ -289,22 +342,16 @@
         <div>
           <div class="modal-block">
             <h3>Project Description</h3>
-            <p>${escapeHtml(p.description)}</p>
+            ${descriptionHtml}
           </div>
-          <div class="modal-block">
-            <h3>Contribution: <span>${escapeHtml(p.role)}</span></h3>
-            ${contributionsHtml}
-          </div>
+          ${contributionBlocksHtml}
           ${awardsHtml}
         </div>
         <aside>
           <div class="modal-block">
             <h3>Project Details</h3>
             <ul class="modal-details-list">
-              <li><strong>Studio</strong><span>${escapeHtml(p.company)}</span></li>
-              <li><strong>When</strong><span>${escapeHtml(p.when)}</span></li>
-              <li><strong>Made With</strong><span>${escapeHtml(p.tech)}</span></li>
-              <li><strong>Platforms</strong><span>${escapeHtml(p.platforms)}</span></li>
+              ${detailsListHtml}
             </ul>
             ${linksHtml}
           </div>
