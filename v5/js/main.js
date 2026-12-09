@@ -23,30 +23,34 @@
     grid.innerHTML = shipped
       .map(
         (p) => `
-      <article class="work-card">
-        <div
-          class="work-thumb is-shipped"
-          data-open-project="${p.id}"
-          role="button"
-          tabindex="0"
-          aria-label="View ${escapeHtml(p.title)} project details"
-        >
+      <article class="work-card" data-open-project="${p.id}">
+        <div class="work-thumb is-shipped">
           <img
             src="${escapeHtml(p.coverImage)}"
             alt="${escapeHtml(p.title)}"
             ${p.coverPosition ? `style="object-position: ${escapeHtml(p.coverPosition)};"` : ''}
             ${p.fallbackImage ? `onerror="this.onerror=null;this.src='${escapeHtml(p.fallbackImage)}';"` : ''}
           />
-          <div class="work-overlay">
+          <span class="work-badge">${escapeHtml(p.badgeLabel || p.company)}</span>
+          <div class="work-overlay" aria-hidden="true">
             <span class="btn-square btn-white-outline">View Project</span>
           </div>
         </div>
         <div class="work-meta">
-          <button type="button" class="work-title" data-open-project="${p.id}">${escapeHtml(p.title)}</button>
-          <div class="work-role">${escapeHtml(p.role)} &middot; <span class="work-company">${escapeHtml(p.company)}</span></div>
+          <h3 class="work-title">${escapeHtml(p.title)}</h3>
+          <div class="work-role">${escapeHtml(p.role)}</div>
           <div class="work-tags">${escapeHtml(p.tagsLabel)}</div>
           ${p.shortBlurb ? `<p class="work-blurb">${escapeHtml(p.shortBlurb)}</p>` : ''}
         </div>
+        <button
+          type="button"
+          class="work-card-cta"
+          data-open-project="${p.id}"
+          aria-label="View ${escapeHtml(p.title)} project details"
+        >
+          <span>View Project</span>
+          <span class="work-card-arrow" aria-hidden="true">&rarr;</span>
+        </button>
       </article>
     `
       )
@@ -61,24 +65,28 @@
     grid.innerHTML = earlier
       .map(
         (p) => `
-      <article class="work-card" data-filters="${escapeHtml((p.filters || []).join(' '))}">
-        <div
-          class="work-thumb is-square"
-          data-open-project="${p.id}"
-          role="button"
-          tabindex="0"
-          aria-label="View ${escapeHtml(p.title)} project details"
-        >
+      <article class="work-card" data-open-project="${p.id}" data-filters="${escapeHtml((p.filters || []).join(' '))}">
+        <div class="work-thumb is-square">
           <img src="${escapeHtml(p.coverImage)}" alt="${escapeHtml(p.title)}" loading="lazy" />
-          <div class="work-overlay">
+          <span class="work-badge">${escapeHtml(p.badgeLabel || p.company)}</span>
+          <div class="work-overlay" aria-hidden="true">
             <span class="btn-square btn-white-outline">View Project</span>
           </div>
         </div>
         <div class="work-meta">
-          <button type="button" class="work-title" data-open-project="${p.id}">${escapeHtml(p.title)}</button>
+          <h3 class="work-title">${escapeHtml(p.title)}</h3>
           <div class="work-role">${escapeHtml(p.role)}</div>
           <div class="work-tags is-earlier">${escapeHtml(p.tagsLabel)}</div>
         </div>
+        <button
+          type="button"
+          class="work-card-cta"
+          data-open-project="${p.id}"
+          aria-label="View ${escapeHtml(p.title)} project details"
+        >
+          <span>View Project</span>
+          <span class="work-card-arrow" aria-hidden="true">&rarr;</span>
+        </button>
       </article>
     `
       )
