@@ -343,8 +343,9 @@ button {
 .hero-content {
   position: relative;
   z-index: 2;
-  width: 48%;
-  padding: 64px 24px 64px 0;
+  width: 43%;
+  max-width: 465px;
+  padding: 64px 32px 64px 0;
 }
 
 .hero-content h2 {
@@ -379,11 +380,13 @@ button {
   font-size: 15px;
   color: #c2cbd1;
   margin-bottom: 16px;
+  text-wrap: pretty;
 }
 
 .hero-bio a {
   color: var(--green);
   border-bottom: 1px solid rgba(132, 198, 143, 0.45);
+  white-space: nowrap;
 }
 
 .hero-bio a:hover {
@@ -1596,6 +1599,7 @@ button {
 
   .hero-content {
     width: 100%;
+    max-width: none;
     padding: 40px 0 48px;
   }
 

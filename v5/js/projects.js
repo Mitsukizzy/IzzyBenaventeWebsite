@@ -81,7 +81,7 @@ window.PORTFOLIO_PROJECTS = [
     when: 'Oct 2018 – Feb 2023',
     tech: 'ReSource Engine, C/C++, Squirrel, Lua',
     platforms: 'PS4, PS5, Xbox One, Xbox Series X|S, Nintendo Switch, PC (Steam & EA)',
-    tagsLabel: 'PC, PlayStation, Xbox, Nintendo Switch',
+    tagsLabel: 'PC (Steam & EA), PS4, PS5, Xbox One, Xbox Series X|S, Nintendo Switch',
     filters: ['game', 'multi'],
     coverImage: 'v4/assets/custom/apex.jpg',
     coverPosition: 'center 62%',
@@ -213,8 +213,8 @@ window.PORTFOLIO_PROJECTS = [
     role: 'UI Engineering Intern',
     when: 'Summer 2015 & Summer 2016',
     tech: 'C++, C#, Lua',
-    platforms: 'PS4, Xbox One, Windows',
-    tagsLabel: 'PS4, Xbox One, PC',
+    platforms: 'PC (Steam & Windows Store), PS4, Xbox One',
+    tagsLabel: 'PC (Steam & Windows Store), PS4, Xbox One',
     filters: ['game', 'multi'],
     coverImage: 'v4/assets/custom/iw.jpg',
     coverPosition: 'center 4%',
@@ -235,7 +235,7 @@ window.PORTFOLIO_PROJECTS = [
       { label: 'Company', value: 'Infinity Ward' },
       { label: 'When', value: 'Summer 2015 & Summer 2016' },
       { label: 'Languages', value: 'C++, C#, Lua' },
-      { label: 'Platforms', value: 'PS4, Xbox One, Windows' }
+      { label: 'Platforms', value: 'PC (Steam & Windows Store), PS4, Xbox One' }
     ],
     awards: [
       '#1 Best-Selling Video Game of 2016 in the U.S. (NPD Group)'
