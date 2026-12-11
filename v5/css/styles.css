@@ -113,11 +113,17 @@ button {
 .site-logo {
   display: inline-flex;
   align-items: center;
+  /* Fill the full bar height (logo stays centered) so it's easy to click */
+  align-self: stretch;
+  padding-right: 16px;
 }
 
+/* Wordmark: Proxima Nova Bold outlined to SVG (tracking 80), same size as the old PNG logo */
 .site-logo img {
-  height: 24px;
+  display: block;
+  height: 17.9px;
   width: auto;
+  margin-left: 3px;
 }
 
 .main-nav ul {
@@ -136,7 +142,7 @@ button {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: #b4bec6;
-  padding: 8px 0;
+  padding: 8px 0 3px; /* underline ~7px below the caps; inline, so text position is unaffected */
   border-bottom: 2px solid transparent;
 }
 

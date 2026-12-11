@@ -22,16 +22,18 @@ window.PORTFOLIO_PROJECTS = [
     thumbImage: 'assets/arkheron_keyart_logo.jpg',
     fallbackImage: 'v4/assets/custom/bonfire.jpg',
     shortBlurb:
-      'Built core player-facing systems on the Features team from early development through launch, spanning meta-progression, UI framework, ranked play, social features, and console platform integration.',
+      'Built core player-facing systems on the Features team from early development through launch, spanning meta-progression, UI framework, social features, and console platform integration.',
     description:
       'Arkheron is a fast-paced, isometric team-based PvP action game from Bonfire Studios where squads climb a dark-fantasy tower, scavenge relic items for new abilities, and fight rival teams across PC and consoles. I joined the Features team early in development and spent nearly four years helping bring the game from early prototypes all the way through launch on PC, PS5, and Xbox.',
     contributionSections: [
       {
         role: 'Senior Software Engineer (Features)',
         paragraphs: [
-          'My biggest area of ownership on Arkheron was meta-progression. After reworking our cosmetics data model, I built the client side of Books and Chapters (our seasonal progression), Collections, Customization, Prestige Rewards, Memories, Challenges, and reward toasts. I wired Books and Chapters to a live backend schedule with remote toggles so we could turn features on or off without a client patch. I also owned ranked mode on the client from the first prototype through launch, covering leagues, placements, promotions, and live rating updates on the HUD and end-of-match screens.',
-          'On the online and social side, I replaced a third-party plugin with a direct Epic Online Services integration for voice and text chat, including the Channels tab, direct messages, and voice settings. I used the Discord Social SDK to build Guilds, cross-play friends, blocking, and presence, and implemented PlayStation and Xbox platform friends and presence for console certification. When features needed backend support, I jumped into our Go services directly for Discord guild matchmaking, push messages, and parallelizing stats processing.',
-          'Alongside those features, I built Death Recap, our redesigned loading screens, and live announcements, and helped shape the UI architecture underneath it all. I set up our Noesis XAML themes and scaling, designed the Screen Stack framework driving every screen (focus, controller nav, deep linking), and built in-game debuggers so other disciplines could test flows without playing full matches. Over time I also became a go-to code reviewer for UI, social, and progression across our team and a co-dev studio (850+ PRs reviewed).'
+          'I owned Arkheron’s meta-progression, the systems that give players long-term goals and rewards between matches. I built the player-facing side of seasonal progression (Books and their Chapters), the Collection and its challenges, Customization, Prestige Rewards, unlockable lore (Memories), and reward pop-ups.',
+          'For online and social features, I integrated Epic Online Services directly for voice and text chat and built the chat experience on top of it: chat channels, direct messages, and voice settings. Using the Discord Social SDK, I built Guilds, cross-play friends, blocking, and online status, and I implemented the PlayStation and Xbox versions of friends and presence to meet console certification requirements. When a feature needed server support, I made the changes in our Go backend myself, including Discord guild matchmaking, push messages, and parallelizing stats processing.',
+          'I also laid much of the UI foundation the game is built on. I set up our Noesis XAML themes and UI scaling, and designed the screen framework that runs every menu in Arkheron, handling focus, controller navigation, and deep linking.',
+          'Beyond those systems, I built Death Recap, the loading screens, live in-game announcements, and debug tools that let the team test flows without playing full matches. I was also a go-to code reviewer for UI, social, and progression work across our team and an external co-development studio, with 850+ pull requests reviewed.',
+          'Two larger systems I worked on didn’t make it into the launch. The first was ranked mode, where I built the client side from its first prototype to a full system with leagues, placement matches, promotions, and live rating updates on the HUD and end-of-match screens. The second was Collection Orbs, which players would earn by playing and open to unlock Collection items faster. I built the opening flow and the screens that showed what you unlocked.'
         ]
       }
     ],
@@ -75,12 +77,12 @@ window.PORTFOLIO_PROJECTS = [
     id: 'apex-legends',
     section: 'shipped',
     title: 'Apex Legends',
-    subtitle: 'Live Service, Free to Play Hero Shooter Battle Royale',
+    subtitle: 'Free-to-play, live-service hero battle royale developed by Respawn Entertainment',
     company: 'Respawn Entertainment',
     role: 'Lead Software Engineer (MTX / Live Content)',
     when: 'Oct 2018 – Feb 2023',
     tech: 'ReSource Engine, C/C++, Squirrel, Lua',
-    platforms: 'PS4, PS5, Xbox One, Xbox Series X|S, Nintendo Switch, PC (Steam & EA)',
+    platforms: 'PC (Steam & EA), PS4, PS5, Xbox One, Xbox Series X|S, Nintendo Switch',
     tagsLabel: 'PC (Steam & EA), PS4, PS5, Xbox One, Xbox Series X|S, Nintendo Switch',
     filters: ['game', 'multi'],
     coverImage: 'v4/assets/custom/apex.jpg',
@@ -115,10 +117,7 @@ window.PORTFOLIO_PROJECTS = [
       { label: 'Company', value: 'Respawn Entertainment' },
       { label: 'When', value: 'Oct 2018 - Feb 2023' },
       { label: 'Languages', value: 'C/C++, Squirrel, Lua' },
-      {
-        label: 'Platforms',
-        value: 'PlayStation®4, PlayStation®5, Xbox One, Xbox Series X|S, Nintendo Switch, and PC via EA App and Steam'
-      }
+      { label: 'Platforms', value: 'PC (Steam & EA), PS4, PS5, Xbox One, Xbox Series X|S, Nintendo Switch' }
     ],
     awards: [
       'GLAAD Media Awards - Outstanding Video Game (2023)',
@@ -152,12 +151,12 @@ window.PORTFOLIO_PROJECTS = [
     id: 'sunset-overdrive',
     section: 'shipped',
     title: 'Sunset Overdrive (PC Port)',
-    subtitle: 'Action-Adventure shooter originally developed by Insomniac Games for Xbox One and ported to PC by Blind Squirrel Games.',
+    subtitle: 'Action-adventure shooter originally developed by Insomniac Games for Xbox One and ported to PC by Blind Squirrel Games',
     company: 'Blind Squirrel Games',
     role: 'Junior UI Engineer',
     when: 'Nov 2017 - Oct 2018',
     tech: 'C++, Actionscript 3, Flash',
-    platforms: 'Windows Store (UWP), Steam',
+    platforms: 'PC (Steam & Windows Store)',
     tagsLabel: 'PC (Steam & Windows Store)',
     filters: ['game'],
     coverImage: 'v4/assets/custom/sunsetoverdrive.jpg',
@@ -183,7 +182,7 @@ window.PORTFOLIO_PROJECTS = [
       { label: 'Company', value: 'Blind Squirrel Games' },
       { label: 'When', value: 'Nov 2017 - Oct 2018' },
       { label: 'Languages', value: 'C++, Actionscript 3, Flash' },
-      { label: 'Platforms', value: 'Windows Store (UWP), Steam' }
+      { label: 'Platforms', value: 'PC (Steam & Windows Store)' }
     ],
     media: [
       {
@@ -208,7 +207,7 @@ window.PORTFOLIO_PROJECTS = [
     id: 'cod-infinite-warfare',
     section: 'shipped',
     title: 'Call of Duty: Infinite Warfare',
-    subtitle: 'Futuristic military FPS set in outer space, developed by Infinity Ward',
+    subtitle: 'Sci-fi military first-person shooter set in space and developed by Infinity Ward',
     company: 'Infinity Ward',
     role: 'UI Engineering Intern',
     when: 'Summer 2015 & Summer 2016',
