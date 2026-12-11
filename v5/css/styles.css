@@ -1227,8 +1227,11 @@ button {
 }
 
 /* Secret Tunnel entrance: invisible until the pointer is right on it, then only barely
-   visible. On touch screens it stays invisible but still works if you tap that spot. */
+   visible. On touch screens it never shows (there's no hover), but tapping that spot
+   still works. */
 .tunnel-door {
+  position: relative;
+  z-index: 0;
   flex-shrink: 0;
   display: inline-flex;
   margin: -12px -10px -12px 0;
@@ -1246,6 +1249,20 @@ button {
   height: 24px;
 }
 
+/* An invisible zone around the icon (mostly to its left) that also counts as hovering it,
+   so the icon fades in as the pointer gets close instead of only once the cursor is
+   covering it. Clicks in this zone are ignored in main.js, and it keeps a normal cursor. */
+.tunnel-door::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  top: -24px;
+  right: 0;
+  bottom: -6px;
+  left: -56px;
+  cursor: default;
+}
+
 .tunnel-door:hover,
 .tunnel-door:focus-visible {
   color: #828f99;
@@ -1256,7 +1273,6 @@ button {
 @media (prefers-reduced-motion: reduce) {
   .tunnel-door { transition: none; }
 }
-
 /* ==========================================================================
    Project Detail Modal (Clean Editorial Light Sheet — v4 CubePortfolio feel)
    ========================================================================== */

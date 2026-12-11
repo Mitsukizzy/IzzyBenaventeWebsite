@@ -560,7 +560,15 @@
 // Secret Tunnel entrance in the footer. It's a button rather than a link so the
 // browser doesn't show a URL preview or tooltip that would give the secret away.
 document.querySelectorAll('.tunnel-door').forEach((door) => {
-  door.addEventListener('click', () => {
+  door.addEventListener('click', (event) => {
+    // Ignore clicks in the hover zone around the icon (.tunnel-door::before). Keyboard
+    // presses have detail 0 and no pointer position, so they always count.
+    if (event.detail !== 0) {
+      const box = door.getBoundingClientRect();
+      const inside = event.clientX >= box.left && event.clientX <= box.right &&
+        event.clientY >= box.top && event.clientY <= box.bottom;
+      if (!inside) return;
+    }
     window.location.href = 'secret-tunnel/';
   });
 });

@@ -3,3 +3,7 @@
 *.DS_Store
 *.exe
 *.zip
+
+# Local preview server config for Claude Code (machine-specific, not part of the site)
+/.claude/launch.json
+/.claude/serve.ps1

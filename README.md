@@ -18,5 +18,5 @@ The Secret Tunnel entrance is a tunnel icon at the far right of the footer's bot
 ## Notes
 
 - **Cache busting:** when `css/styles.css`, `js/projects.js` or `js/main.js` change, bump the `?v=` tag on their links in both `index.html` and `works.html`. Cloudflare caches CSS and JS for hours, but not HTML.
-- **Archived versions** are kept as they were, except: assets load over https, old Google Analytics is removed, visible email addresses are redacted, images are compressed, every page has `noindex` and a "Back to the Secret Tunnel" link.
+- **Archived versions** are kept as they were, except: assets load over https, old Google Analytics is removed, visible email addresses are redacted, images are compressed, every page has `noindex` and a "Back to the Tunnel" button.
 - **Old Unity Web Player games** (Arcis, Ultimate Space Combat, Toppletarian) no longer run in browsers. Their links in the old sites point to `secret-tunnel/lost-to-time.html`. A fourth Unity game, Pinball, was never linked from any archived page. The original builds of all four are still in git history (for example `git show 9a88047 --stat`).
