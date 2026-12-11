@@ -1,0 +1,5 @@
+# Cloudflare Pages response headers.
+# Keep the Secret Tunnel (old versions of the site) out of search results.
+# Note: don't block it in robots.txt instead; Google must be able to crawl a page to see noindex.
+/secret-tunnel/*
+  X-Robots-Tag: noindex, nofollow

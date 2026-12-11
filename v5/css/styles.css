@@ -417,7 +417,7 @@ button {
 .collage-section {
   background-image:
     linear-gradient(rgba(30, 35, 39, 0.42), rgba(30, 35, 39, 0.42)),
-    url('../v4/assets/custom/parallaxbg.jpg');
+    url('../assets/parallaxbg.jpg');
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
@@ -648,7 +648,7 @@ button {
   height: 520px;
   background-image:
     linear-gradient(180deg, rgba(47, 53, 59, 0.76) 0%, rgba(47, 53, 59, 0.86) 58%, var(--dark-1) 100%),
-    url('../v4/assets/projects/proj3_1.jpg');
+    url('../assets/projects/proj3_1.jpg');
   background-size: cover;
   background-position: center 32%;
   pointer-events: none;
@@ -1217,6 +1217,44 @@ button {
   padding: 20px 0;
   font-size: 13px;
   color: #828f99;
+}
+
+.footer-bottom .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+/* Secret Tunnel entrance: invisible until the pointer is right on it, then only barely
+   visible. On touch screens it stays invisible but still works if you tap that spot. */
+.tunnel-door {
+  flex-shrink: 0;
+  display: inline-flex;
+  margin: -12px -10px -12px 0;
+  padding: 10px;
+  border: 0;
+  background: none;
+  color: #828f99;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.tunnel-door svg {
+  width: 24px;
+  height: 24px;
+}
+
+.tunnel-door:hover,
+.tunnel-door:focus-visible {
+  color: #828f99;
+  opacity: 0.15;
+  outline: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tunnel-door { transition: none; }
 }
 
 /* ==========================================================================

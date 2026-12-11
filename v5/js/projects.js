@@ -20,7 +20,7 @@ window.PORTFOLIO_PROJECTS = [
     coverImage: 'assets/arkheron_keyart_logo.jpg',
     coverPosition: 'center 42%',
     thumbImage: 'assets/arkheron_keyart_logo.jpg',
-    fallbackImage: 'v4/assets/custom/bonfire.jpg',
+    fallbackImage: 'assets/bonfire.jpg',
     shortBlurb:
       'Built core player-facing systems on the Features team from early development through launch, spanning meta-progression, UI framework, social features, and console platform integration.',
     description:
@@ -85,9 +85,9 @@ window.PORTFOLIO_PROJECTS = [
     platforms: 'PC (Steam & EA), PS4, PS5, Xbox One, Xbox Series X|S, Nintendo Switch',
     tagsLabel: 'PC (Steam & EA), PS4, PS5, Xbox One, Xbox Series X|S, Nintendo Switch',
     filters: ['game', 'multi'],
-    coverImage: 'v4/assets/custom/apex.jpg',
+    coverImage: 'assets/covers/apex.jpg',
     coverPosition: 'center 62%',
-    thumbImage: 'v4/assets/custom/apex.jpg',
+    thumbImage: 'assets/covers/apex.jpg',
     shortBlurb:
       'Over 4 years growing from SWE Generalist to Lead SWE on Live Content (MTX), owning the in-game store and bundles, seasonal events, EA integrations, and hiring.',
     description:
@@ -133,13 +133,13 @@ window.PORTFOLIO_PROJECTS = [
         thumb: 'https://i.ytimg.com/vi/luDmv85AFCg/hqdefault.jpg',
         label: 'Official Trailer'
       },
-      { type: 'image', src: 'v4/assets/projects/apex_0.jpg', label: 'Lobby & Events' },
-      { type: 'image', src: 'v4/assets/projects/apex_1.jpg', label: 'Player Messaging' },
-      { type: 'image', src: 'v4/assets/projects/apex_2.jpg', label: 'Featured Store' },
-      { type: 'image', src: 'v4/assets/projects/apex_2_1.jpg', label: 'Bonus Bundle' },
-      { type: 'image', src: 'v4/assets/projects/apex_2_2.jpg', label: 'Bundle View' },
-      { type: 'image', src: 'v4/assets/projects/apex_3.jpg', label: 'Event Store' },
-      { type: 'image', src: 'v4/assets/projects/apex_4.jpg', label: 'Event Bundle' }
+      { type: 'image', src: 'assets/projects/apex_0.jpg', label: 'Lobby & Events' },
+      { type: 'image', src: 'assets/projects/apex_1.jpg', label: 'Player Messaging' },
+      { type: 'image', src: 'assets/projects/apex_2.jpg', label: 'Featured Store' },
+      { type: 'image', src: 'assets/projects/apex_2_1.jpg', label: 'Bonus Bundle' },
+      { type: 'image', src: 'assets/projects/apex_2_2.jpg', label: 'Bundle View' },
+      { type: 'image', src: 'assets/projects/apex_3.jpg', label: 'Event Store' },
+      { type: 'image', src: 'assets/projects/apex_4.jpg', label: 'Event Bundle' }
     ],
     links: [
       { label: 'Steam Store Page', url: 'https://store.steampowered.com/app/1172470/Apex_Legends/' },
@@ -159,9 +159,9 @@ window.PORTFOLIO_PROJECTS = [
     platforms: 'PC (Steam & Windows Store)',
     tagsLabel: 'PC (Steam & Windows Store)',
     filters: ['game'],
-    coverImage: 'v4/assets/custom/sunsetoverdrive.jpg',
+    coverImage: 'assets/covers/sunsetoverdrive.jpg',
     coverPosition: 'center 32%',
-    thumbImage: 'v4/assets/custom/sunsetoverdrive.jpg',
+    thumbImage: 'assets/covers/sunsetoverdrive.jpg',
     shortBlurb:
       'One of five engineers porting Sunset Overdrive from Xbox One to PC, covering the mouse-interactable map and menus, clickable button hints, display options, and multi-save UI.',
     description:
@@ -191,12 +191,12 @@ window.PORTFOLIO_PROJECTS = [
         thumb: 'https://i.ytimg.com/vi/xDNW-u5-kCo/hqdefault.jpg',
         label: 'PC Launch Trailer'
       },
-      { type: 'image', src: 'v4/assets/projects/sunset_1.jpg', label: 'Key Prompts' },
-      { type: 'image', src: 'v4/assets/projects/sunset_1_1.jpg', label: 'Tutorial Hints' },
-      { type: 'image', src: 'v4/assets/projects/sunset_2.jpg', label: 'Interactive Map' },
-      { type: 'image', src: 'v4/assets/projects/sunset_3.jpg', label: 'Display Options' },
-      { type: 'image', src: 'v4/assets/projects/sunset_3_2.jpg', label: 'Save / Load UI' },
-      { type: 'image', src: 'v4/assets/projects/sunset_4.jpg', label: 'Weapon Menu' }
+      { type: 'image', src: 'assets/projects/sunset_1.jpg', label: 'Key Prompts' },
+      { type: 'image', src: 'assets/projects/sunset_1_1.jpg', label: 'Tutorial Hints' },
+      { type: 'image', src: 'assets/projects/sunset_2.jpg', label: 'Interactive Map' },
+      { type: 'image', src: 'assets/projects/sunset_3.jpg', label: 'Display Options' },
+      { type: 'image', src: 'assets/projects/sunset_3_2.jpg', label: 'Save / Load UI' },
+      { type: 'image', src: 'assets/projects/sunset_4.jpg', label: 'Weapon Menu' }
     ],
     links: [
       { label: 'Steam Store Page', url: 'https://store.steampowered.com/app/847370/Sunset_Overdrive/' }
@@ -215,9 +215,9 @@ window.PORTFOLIO_PROJECTS = [
     platforms: 'PC (Steam & Windows Store), PS4, Xbox One',
     tagsLabel: 'PC (Steam & Windows Store), PS4, Xbox One',
     filters: ['game', 'multi'],
-    coverImage: 'v4/assets/custom/iw.jpg',
+    coverImage: 'assets/covers/iw.jpg',
     coverPosition: 'center 4%',
-    thumbImage: 'v4/assets/custom/iw.jpg',
+    thumbImage: 'assets/covers/iw.jpg',
     shortBlurb:
       'Two-time UI engineering intern shipping menus, multiplayer rewards summary, mission teams UI, and internal UI pipeline tools across all modes.',
     description:
@@ -247,11 +247,11 @@ window.PORTFOLIO_PROJECTS = [
         thumb: 'https://i.ytimg.com/vi/0-Eoc9tAq9A/hqdefault.jpg',
         label: 'Launch Trailer'
       },
-      { type: 'image', src: 'v4/assets/projects/proj2_1.jpg', label: 'Jackal Cockpit HUD' },
-      { type: 'image', src: 'v4/assets/projects/proj2_2.jpg', label: 'Mission Select' },
-      { type: 'image', src: 'v4/assets/projects/proj2_3.jpg', label: 'Create a Class' },
-      { type: 'image', src: 'v4/assets/projects/proj2_4.jpg', label: 'Custom Game' },
-      { type: 'image', src: 'v4/assets/projects/proj2_5.jpg', label: 'Zombies Lobby' }
+      { type: 'image', src: 'assets/projects/proj2_1.jpg', label: 'Jackal Cockpit HUD' },
+      { type: 'image', src: 'assets/projects/proj2_2.jpg', label: 'Mission Select' },
+      { type: 'image', src: 'assets/projects/proj2_3.jpg', label: 'Create a Class' },
+      { type: 'image', src: 'assets/projects/proj2_4.jpg', label: 'Custom Game' },
+      { type: 'image', src: 'assets/projects/proj2_5.jpg', label: 'Zombies Lobby' }
     ],
     links: [
       { label: 'Steam Store Page', url: 'https://store.steampowered.com/app/292730/Call_of_Duty_Infinite_Warfare/' },
@@ -276,8 +276,8 @@ window.PORTFOLIO_PROJECTS = [
     platforms: 'VR (Oculus Rift)',
     tagsLabel: 'game / unity / vr',
     filters: ['game', 'unity', 'vr'],
-    coverImage: 'v4/assets/custom/elementerra.jpg',
-    thumbImage: 'v4/assets/custom/elementerra.jpg',
+    coverImage: 'assets/covers/elementerra.jpg',
+    thumbImage: 'assets/covers/elementerra.jpg',
     description:
       "ElemenTerra was one of five Advanced Game Projects developed at USC during the 2014-2015 school year. It is a virtual reality world-building game using the Oculus Rift and Sixense STEM. The team leads, Max and Camille, went on to create a company called Freeform Labs. In March 2016, ElemenTerra became a part of Starbreeze Studios and they're doing some exciting work together.",
     contributionSections: [
@@ -307,10 +307,10 @@ window.PORTFOLIO_PROJECTS = [
         thumb: 'https://i.ytimg.com/vi/IxFzxlf_L9Y/hqdefault.jpg',
         label: 'Trailer'
       },
-      { type: 'image', src: 'v4/assets/projects/proj5_1.jpg', label: 'Planet View' },
-      { type: 'image', src: 'v4/assets/projects/proj5_2.jpg', label: 'World View' },
-      { type: 'image', src: 'v4/assets/projects/proj5_3.jpg', label: 'Gameplay' },
-      { type: 'image', src: 'v4/assets/projects/proj5_4.jpg', label: 'VR Demo' }
+      { type: 'image', src: 'assets/projects/proj5_1.jpg', label: 'Planet View' },
+      { type: 'image', src: 'assets/projects/proj5_2.jpg', label: 'World View' },
+      { type: 'image', src: 'assets/projects/proj5_3.jpg', label: 'Gameplay' },
+      { type: 'image', src: 'assets/projects/proj5_4.jpg', label: 'VR Demo' }
     ],
     links: [
       {
@@ -333,8 +333,8 @@ window.PORTFOLIO_PROJECTS = [
     platforms: 'Windows w/ Steam Integration',
     tagsLabel: 'game / unreal engine / web',
     filters: ['game', 'unreal', 'web'],
-    coverImage: 'v4/assets/custom/skyshot.jpg',
-    thumbImage: 'v4/assets/custom/skyshot.jpg',
+    coverImage: 'assets/covers/skyshot.jpg',
+    thumbImage: 'assets/covers/skyshot.jpg',
     description:
       'Skyshot is a multiplayer sport that combines parkour movement with grappling hooks. Players swing around the arena to pursue the ball, outmaneuver opponents, and score. Soar over your opponents in a futuristic urban landscape as you climb, pull, and shoot for ultimate victory in the Skyshot arena. The aesthetic of Skyshot is industrial, with touches of glass and stone in a big-city environment.',
     contributionSections: [
@@ -360,11 +360,11 @@ window.PORTFOLIO_PROJECTS = [
         thumb: 'https://i.ytimg.com/vi/d0PN-ocTaMA/hqdefault.jpg',
         label: 'Gameplay Video'
       },
-      { type: 'image', src: 'v4/assets/projects/proj3_1.jpg', label: 'Arena 1' },
-      { type: 'image', src: 'v4/assets/projects/proj3_2.jpg', label: 'Arena 2' },
-      { type: 'image', src: 'v4/assets/projects/proj3_3.jpg', label: 'UI / Menu' },
-      { type: 'image', src: 'v4/assets/projects/proj3_4.jpg', label: 'Gameplay' },
-      { type: 'image', src: 'v4/assets/projects/proj3_5.jpg', label: 'Title Art' }
+      { type: 'image', src: 'assets/projects/proj3_1.jpg', label: 'Arena 1' },
+      { type: 'image', src: 'assets/projects/proj3_2.jpg', label: 'Arena 2' },
+      { type: 'image', src: 'assets/projects/proj3_3.jpg', label: 'UI / Menu' },
+      { type: 'image', src: 'assets/projects/proj3_4.jpg', label: 'Gameplay' },
+      { type: 'image', src: 'assets/projects/proj3_5.jpg', label: 'Title Art' }
     ],
     links: [],
     related: ['elementerra', 'psychic', 'sunset-overdrive']
@@ -382,8 +382,8 @@ window.PORTFOLIO_PROJECTS = [
     platforms: 'FireTV, AppleTV, Android, Windows',
     tagsLabel: 'game / unity / multi-platform',
     filters: ['game', 'unity'],
-    coverImage: 'v4/assets/custom/psychic.jpg',
-    thumbImage: 'v4/assets/custom/psychic.jpg',
+    coverImage: 'assets/covers/psychic.jpg',
+    thumbImage: 'assets/covers/psychic.jpg',
     description:
       'Psychic was the MFA Thesis project of Ascot Smith, the lead of Team Psychic. At its peak, the team had approximately 15 members, mostly artists, animators, and designers. It was also one of six Advanced Game Projects developed at USC for the 2015-2016 school year. It features a psychic detective in a Telltale-style narrative and was initially developed for the Amazon FireTV.',
     contributionSections: [
@@ -411,9 +411,9 @@ window.PORTFOLIO_PROJECTS = [
         thumb: 'https://i.ytimg.com/vi/HvR5ZO8KPgg/hqdefault.jpg',
         label: 'Trailer'
       },
-      { type: 'image', src: 'v4/assets/projects/proj4_1.jpg', label: 'Scene 1' },
-      { type: 'image', src: 'v4/assets/projects/proj4_2.jpg', label: 'Scene 2' },
-      { type: 'image', src: 'v4/assets/projects/proj4_3.jpg', label: 'Scene 3' }
+      { type: 'image', src: 'assets/projects/proj4_1.jpg', label: 'Scene 1' },
+      { type: 'image', src: 'assets/projects/proj4_2.jpg', label: 'Scene 2' },
+      { type: 'image', src: 'assets/projects/proj4_3.jpg', label: 'Scene 3' }
     ],
     links: [],
     related: ['archipelago', 'elementerra', 'skyshot']
@@ -431,8 +431,8 @@ window.PORTFOLIO_PROJECTS = [
     platforms: 'Windows, Mac',
     tagsLabel: 'game / unity',
     filters: ['game', 'unity'],
-    coverImage: 'v4/assets/custom/arch.jpg',
-    thumbImage: 'v4/assets/custom/arch.jpg',
+    coverImage: 'assets/covers/arch.jpg',
+    thumbImage: 'assets/covers/arch.jpg',
     description:
       'An adventure-survival game where you explore islands and scavenge in the hopes of surviving long enough to find a way out of the archipelago. There will be day and night differences, with night time being a particularly dangerous time to be moving around as the island is full of treacherous beasts. Surviving isn’t easy and you’ll have to collect resources to sustain yourself through each day.',
     contributionSections: [
@@ -456,11 +456,11 @@ window.PORTFOLIO_PROJECTS = [
         thumb: 'https://i.ytimg.com/vi/9NxR4-VQDYY/hqdefault.jpg',
         label: 'Demo Video'
       },
-      { type: 'image', src: 'v4/assets/projects/proj7_1.jpg', label: 'Island 1' },
-      { type: 'image', src: 'v4/assets/projects/proj7_2.jpg', label: 'Island 2' },
-      { type: 'image', src: 'v4/assets/projects/proj7_3.jpg', label: 'Night' },
-      { type: 'image', src: 'v4/assets/projects/proj7_4.jpg', label: 'Journal' },
-      { type: 'image', src: 'v4/assets/projects/proj7_5.jpg', label: 'Campfire' }
+      { type: 'image', src: 'assets/projects/proj7_1.jpg', label: 'Island 1' },
+      { type: 'image', src: 'assets/projects/proj7_2.jpg', label: 'Island 2' },
+      { type: 'image', src: 'assets/projects/proj7_3.jpg', label: 'Night' },
+      { type: 'image', src: 'assets/projects/proj7_4.jpg', label: 'Journal' },
+      { type: 'image', src: 'assets/projects/proj7_5.jpg', label: 'Campfire' }
     ],
     links: [
       { label: 'GitHub', url: 'https://github.com/Mitsukizzy/Archipelago' },
@@ -484,8 +484,8 @@ window.PORTFOLIO_PROJECTS = [
     platforms: 'Web, Alexa',
     tagsLabel: 'web / hackathon',
     filters: ['web', 'hack'],
-    coverImage: 'v4/assets/custom/artemis.jpg',
-    thumbImage: 'v4/assets/custom/artemis.jpg',
+    coverImage: 'assets/covers/artemis.jpg',
+    thumbImage: 'assets/covers/artemis.jpg',
     description:
       'Artemis is an Amazon Alexa experience that changes the way you engage in fitness and meal tracking. Log your food, caloric intake, and know what the breakdown of your daily diet is with a simple command. All you have to do is tell Artemis that you ate something, and she\'ll automatically record it for you, retrieve all pertinent nutrition information, and see how it stacks up with your daily goals. Check how you\'re doing at anytime by asking Artemis, "How am I doing?" or looking up your stats presented in a clear and digestible way on the web dashboard.',
     contributionSections: [
@@ -510,7 +510,7 @@ window.PORTFOLIO_PROJECTS = [
       'Facebook - Top Choice'
     ],
     media: [
-      { type: 'image', src: 'v4/assets/projects/proj1_1.jpg', label: 'Dashboard' }
+      { type: 'image', src: 'assets/projects/proj1_1.jpg', label: 'Dashboard' }
     ],
     links: [
       { label: 'Devpost Entry', url: 'https://devpost.com/software/artemis' }
@@ -530,8 +530,8 @@ window.PORTFOLIO_PROJECTS = [
     platforms: 'Web, Alexa',
     tagsLabel: 'web / hackathon',
     filters: ['web', 'hack'],
-    coverImage: 'v4/assets/custom/echochef.jpg',
-    thumbImage: 'v4/assets/custom/echochef.jpg',
+    coverImage: 'assets/covers/echochef.jpg',
+    thumbImage: 'assets/covers/echochef.jpg',
     description:
       'Echo Chef provides a hands-free way to follow recipes while you cook, able to guide you through recipes interactively. Think of it as your personal assistant in the kitchen. Just add your favorite recipes to our web interface and then you can ask Echo Chef anything about them, such as step by step instructions, preheat temperatures, and more. In addition to its functionality in the kitchen, we track the data from the recipes you use and deliver it in an easily digestible way, from the completion time of each recipe, to your most used ingredients.',
     contributionSections: [
@@ -552,15 +552,15 @@ window.PORTFOLIO_PROJECTS = [
     awardsTitle: 'Awards from TreeHacks 2016',
     awards: ['Illumio - Best Use of Data Visualization'],
     media: [
-      { type: 'image', src: 'v4/assets/projects/proj6_1.jpg', label: 'Web UI' },
+      { type: 'image', src: 'assets/projects/proj6_1.jpg', label: 'Web UI' },
       {
         type: 'youtube',
         id: 'Fua0iAD6cEY',
         thumb: 'https://i.ytimg.com/vi/Fua0iAD6cEY/hqdefault.jpg',
         label: 'Demo Video'
       },
-      { type: 'image', src: 'v4/assets/projects/proj6_2.jpg', label: 'Recipes' },
-      { type: 'image', src: 'v4/assets/projects/proj6_3.jpg', label: 'Analytics' }
+      { type: 'image', src: 'assets/projects/proj6_2.jpg', label: 'Recipes' },
+      { type: 'image', src: 'assets/projects/proj6_3.jpg', label: 'Analytics' }
     ],
     links: [
       { label: 'Devpost', url: 'https://devpost.com/software/treehacks2016' }
@@ -580,8 +580,8 @@ window.PORTFOLIO_PROJECTS = [
     platforms: 'Web, Android, iOS',
     tagsLabel: 'web',
     filters: ['web'],
-    coverImage: 'v4/assets/custom/slickdeals.jpg',
-    thumbImage: 'v4/assets/custom/slickdeals.jpg',
+    coverImage: 'assets/covers/slickdeals.jpg',
+    thumbImage: 'assets/covers/slickdeals.jpg',
     description:
       'Often described as the "Reddit for deals," Slickdeals is the top deal sharing community on the internet. The Slickdeals Price Tracker is a tool on the site that allows users to track items and receive notifications when the price drops. Just paste the URL of any items from the supported retailers, and that item\'s price will be tracked and checked against all other retailers who sell that same item to show you the current lowest price, all time lowest price, and a graph of the item\'s price history.',
     contributionSections: [
@@ -599,8 +599,8 @@ window.PORTFOLIO_PROJECTS = [
       { label: 'Platforms', value: 'Web, Android, iOS' }
     ],
     media: [
-      { type: 'image', src: 'v4/assets/projects/proj8_1.jpg', label: 'Slickdeals UI' },
-      { type: 'image', src: 'v4/assets/projects/proj8_2.jpg', label: 'Price Tracker' }
+      { type: 'image', src: 'assets/projects/proj8_1.jpg', label: 'Slickdeals UI' },
+      { type: 'image', src: 'assets/projects/proj8_2.jpg', label: 'Price Tracker' }
     ],
     links: [
       { label: 'Visit the Site', url: 'https://slickdeals.net/' }
@@ -620,8 +620,8 @@ window.PORTFOLIO_PROJECTS = [
     platforms: 'Web',
     tagsLabel: 'web',
     filters: ['web'],
-    coverImage: 'v4/assets/custom/pinscreen.jpg',
-    thumbImage: 'v4/assets/custom/pinscreen.jpg',
+    coverImage: 'assets/covers/pinscreen.jpg',
+    thumbImage: 'assets/covers/pinscreen.jpg',
     description:
       'Web showcase and interactive prototype built for Pinscreen’s real-time 3D facial avatar technology (featured in TechCrunch and SIGGRAPH Asia).',
     contributionSections: [
@@ -667,8 +667,8 @@ window.PORTFOLIO_PROJECTS = [
     platforms: 'Web',
     tagsLabel: 'web / hackathon',
     filters: ['web', 'hack'],
-    coverImage: 'v4/assets/custom/whiteboard.jpg',
-    thumbImage: 'v4/assets/custom/whiteboard.jpg',
+    coverImage: 'assets/covers/whiteboard.jpg',
+    thumbImage: 'assets/covers/whiteboard.jpg',
     description: [
       'Whiteboard Learning is a platform for classroom communities that utilizes both mobile devices and All in One PCs. We developed our application for the AT&T IOT Hackathon where we won 1st place in the Education category and 3rd place in the overall competition.',
       'I created the initial concept of the app and programmed the front end for web with mobile and All in One PCs in mind.'
@@ -708,8 +708,8 @@ window.PORTFOLIO_PROJECTS = [
     platforms: 'Windows RT, Windows',
     tagsLabel: 'game / unity / hackathon',
     filters: ['game', 'unity', 'hack'],
-    coverImage: 'v4/assets/custom/ultimate.jpg',
-    thumbImage: 'v4/assets/custom/ultimate.jpg',
+    coverImage: 'assets/covers/ultimate.jpg',
+    thumbImage: 'assets/covers/ultimate.jpg',
     description:
       'A space-themed, touch-controlled game for the Windows Tablet (sorry that the gif was recorded on PC). Along with three friends, I programmed for 24 hours straight to create a playable game with smooth, intuitive touch/gesture controls. I was also heavily involved in the design phase before the hackathon where we decided what the game would be.',
     contributionSections: [],
@@ -722,12 +722,12 @@ window.PORTFOLIO_PROJECTS = [
     media: [
       {
         type: 'video',
-        src: 'v4/assets/projects/proj11.mp4',
-        thumb: 'v4/assets/projects/proj11_1.jpg',
+        src: 'assets/projects/proj11.mp4',
+        thumb: 'assets/projects/proj11_1.jpg',
         label: 'Gameplay Video'
       },
-      { type: 'image', src: 'v4/assets/projects/proj11_1.jpg', label: 'Gameplay 1' },
-      { type: 'image', src: 'v4/assets/projects/proj11_2.jpg', label: 'Gameplay 2' }
+      { type: 'image', src: 'assets/projects/proj11_1.jpg', label: 'Gameplay 1' },
+      { type: 'image', src: 'assets/projects/proj11_2.jpg', label: 'Gameplay 2' }
     ],
     links: [],
     related: ['archipelago', 'elementerra', 'psychic']

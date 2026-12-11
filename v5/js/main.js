@@ -556,3 +556,11 @@
   bindFilters();
   bindEvents();
 })();
+
+// Secret Tunnel entrance in the footer. It's a button rather than a link so the
+// browser doesn't show a URL preview or tooltip that would give the secret away.
+document.querySelectorAll('.tunnel-door').forEach((door) => {
+  door.addEventListener('click', () => {
+    window.location.href = 'secret-tunnel/';
+  });
+});

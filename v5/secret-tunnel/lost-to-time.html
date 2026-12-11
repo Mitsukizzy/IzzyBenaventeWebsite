@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lost to Time | Izzy Benavente</title>
+  <meta name="robots" content="noindex, nofollow" />
+
+  <link rel="icon" href="/favicon.ico" sizes="32x32" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Roboto+Condensed:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="tunnel.css?v=20261210.3" />
+</head>
+<body>
+  <main class="lost">
+    <h1>Lost to time</h1>
+    <div class="accent-bar"></div>
+    <p id="lost-intro">A few of my old projects were made for the Unity Web Player, a browser plugin that hasn&rsquo;t worked in any modern browser for years.</p>
+    <p id="lost-hope">I&rsquo;m hoping to bring them back someday, so check back later!</p>
+    <div class="lost-actions">
+      <button type="button" class="btn" id="go-back">&larr; Go back</button>
+      <a class="btn" href="./">Secret Tunnel</a>
+    </div>
+  </main>
+  <script>
+    (function () {
+      var game = new URLSearchParams(location.search).get('game');
+      if (game) {
+        var name = game.slice(0, 60);
+        var intro = document.getElementById('lost-intro');
+        intro.textContent = ' was made for the Unity Web Player, a browser plugin that hasn\u2019t worked in any modern browser for years.';
+        var strong = document.createElement('strong');
+        strong.textContent = name;
+        intro.prepend(strong);
+        document.getElementById('lost-hope').textContent = 'I\u2019m hoping to bring it back someday, so check back later!';
+        document.title = name + ' | Lost to Time';
+      }
+      var back = document.getElementById('go-back');
+      if (history.length > 1) back.addEventListener('click', function () { history.back(); });
+      else back.hidden = true;
+    })();
+  </script>
+</body>
+</html>
