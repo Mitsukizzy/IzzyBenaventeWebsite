@@ -1698,8 +1698,11 @@ button {
 }
 
 @media (max-width: 600px) {
+  /* Only the sides: a full padding shorthand here would wipe out the footer's
+     top and bottom spacing (.footer-main is also a .container). */
   .container {
-    padding: 0 18px;
+    padding-left: 18px;
+    padding-right: 18px;
   }
 
   .role-banner h1 {
