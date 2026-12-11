@@ -15,14 +15,13 @@
     href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Roboto+Condensed:wght@400;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="tunnel.css?v=20261210.3" />
+  <link rel="stylesheet" href="tunnel.css?v=20261210.9" />
 </head>
 <body>
   <main class="lost">
     <h1>Lost to time</h1>
     <div class="accent-bar"></div>
     <p id="lost-intro">A few of my old projects were made for the Unity Web Player, a browser plugin that hasn&rsquo;t worked in any modern browser for years.</p>
-    <p id="lost-hope">I&rsquo;m hoping to bring them back someday, so check back later!</p>
     <div class="lost-actions">
       <button type="button" class="btn" id="go-back">&larr; Go back</button>
       <a class="btn" href="./">Secret Tunnel</a>
@@ -38,7 +37,6 @@
         var strong = document.createElement('strong');
         strong.textContent = name;
         intro.prepend(strong);
-        document.getElementById('lost-hope').textContent = 'I\u2019m hoping to bring it back someday, so check back later!';
         document.title = name + ' | Lost to Time';
       }
       var back = document.getElementById('go-back');

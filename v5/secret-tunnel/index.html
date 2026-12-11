@@ -17,106 +17,111 @@
     href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Roboto+Condensed:wght@400;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="tunnel.css?v=20261210.3" />
+  <link rel="stylesheet" href="tunnel.css?v=20261210.9" />
 </head>
 <body>
   <main class="tunnel">
-    <a class="tunnel-home" href="/">&larr; Back to the main site</a>
+    <nav class="tunnel-nav" aria-label="Secret Tunnel navigation">
+      <a class="tunnel-home" href="/">&larr; Back to the main site</a>
+      <div class="tunnel-brand">
+        <svg class="tunnel-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M2 21h20" />
+          <path d="M4 21V12a8 8 0 0 1 16 0v9" />
+          <path d="M8 21v-8a4 4 0 0 1 8 0v8" />
+          <path d="M11 21l.5-4M13 21l-.5-4" />
+        </svg>
+        <h1>Secret Tunnel</h1>
+      </div>
+    </nav>
+
     <header class="tunnel-header">
-      <svg class="tunnel-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M2 21h20" />
-        <path d="M4 21V12a8 8 0 0 1 16 0v9" />
-        <path d="M8 21v-8a4 4 0 0 1 8 0v8" />
-        <path d="M11 21l.5-4M13 21l-.5-4" />
-      </svg>
-      <h1>Secret Tunnel</h1>
-      <div class="accent-bar"></div>
-      <p>Hey, you found my easter egg! I decided it might be fun to have a place to showcase my old websites (even though it's a bit embarrassing),
-        but you can see how my preferences, style, and skills changed over the years starting from 2013. Enjoy!</p>
+      <div class="tunnel-meta">
+        <p class="tunnel-label">Archive</p>
+        <p class="tunnel-sub">2013&ndash;2026 &middot; 7 iterations</p>
+      </div>
+      <p class="tunnel-intro">Hi there! Looks like you found my little easter egg. Yes, the name is inspired by ATLA. I decided it might be fun to have a place to showcase my old websites (even if it&rsquo;s a bit embarrassing)
+        so you can see how my preferences, style, and skills changed over the years, starting from 2013. Enjoy!</p>
     </header>
 
     <ol class="eras">
       <li class="era">
         <a class="era-link" href="2013/">
-          <img class="era-thumb" src="thumbs/2013.jpg" alt="The 2013 site: a big orange Welcome heading next to a photo of me at Versailles" width="800" height="500" loading="lazy" />
-          <div>
-            <h2 class="era-year">2013</h2>
-            <p class="era-name">Where it all started</p>
-            <p class="era-desc">The very first version of my site, made with straight HTML and CSS.</p>
-            <span class="era-cta">Visit 2013 &rarr;</span>
+          <img class="era-thumb" src="thumbs/2013.jpg?v=2" alt="The 2013 site: a big orange Welcome heading next to a photo of me at Versailles" width="800" height="500" loading="lazy" />
+          <div class="era-body">
+            <h2 class="era-name">Where it all started</h2>
+            <p class="era-desc">The very first version of my site from 2013, made with straight HTML and CSS. At this point, one-page sites were already super popular.</p>
+            <span class="era-cta"><span class="era-cta-label">Visit 2013</span><span class="era-arrow" aria-hidden="true">&rarr;</span></span>
           </div>
         </a>
       </li>
+
       <li class="era">
         <a class="era-link" href="summer-2014/">
-          <img class="era-thumb" src="thumbs/summer-2014.jpg" alt="The summer 2014 site: a pale green banner saying Hi everyone, with a dark side menu" width="800" height="500" loading="lazy" />
-          <div>
-            <h2 class="era-year">Summer 2014</h2>
-            <p class="era-name">Trying out Bootstrap</p>
-            <p class="era-desc">A redesign I built with Bootstrap as frameworks like it were catching on.</p>
-            <span class="era-cta">Visit summer 2014 &rarr;</span>
+          <img class="era-thumb" src="thumbs/summer-2014.jpg?v=2" alt="The summer 2014 site: a pale green banner saying Hi everyone, with a dark side menu" width="800" height="500" loading="lazy" />
+          <div class="era-body">
+            <h2 class="era-name">Trying out Bootstrap</h2>
+            <p class="era-desc">A summer 2014 redesign I built with Bootstrap as frameworks like it were catching on. You can see that I discovered columns and kept using them.</p>
+            <span class="era-cta"><span class="era-cta-label">Visit summer 2014</span><span class="era-arrow" aria-hidden="true">&rarr;</span></span>
           </div>
         </a>
       </li>
+
       <li class="era">
         <a class="era-link" href="2014/">
           <img class="era-thumb" src="thumbs/2014.jpg?v=2" alt="The late 2014 site: a Las Vegas skyline photo with my name in the top right" width="800" height="500" loading="lazy" />
-          <div>
-            <h2 class="era-year">Late 2014</h2>
-            <p class="era-name">Starting over again</p>
-            <p class="era-desc">Yet another redesign of my personal site. I was really into hexagons because I played a ton of Super Hexagon during that time,
-              and I was experimenting with the Foundation framework.</p>
-            <span class="era-cta">Visit late 2014 &rarr;</span>
+          <div class="era-body">
+            <h2 class="era-name">Hexagons</h2>
+            <p class="era-desc">Yet another redesign in late 2014. Because I had been playing Super Hexagon, I really wanted to use hexagons in some way in this update.
+              I was also experimenting with the Foundation framework.</p>
+            <span class="era-cta"><span class="era-cta-label">Visit late 2014</span><span class="era-arrow" aria-hidden="true">&rarr;</span></span>
           </div>
         </a>
       </li>
+
       <li class="era">
         <a class="era-link" href="2015/">
           <img class="era-thumb" src="thumbs/2015.jpg?v=2" alt="The 2015 site: my name in yellow and grey on a black background" width="800" height="500" loading="lazy" />
-          <div>
-            <h2 class="era-year">2015</h2>
-            <p class="era-name">One-page sites were the trend</p>
-            <p class="era-desc">Another big redesign, where I moved everything onto one page since that was the cool thing to do at the time. I built it with Pure CSS and had a lot of fun getting the smooth scrolling between sections to feel just right.</p>
-            <span class="era-cta">Visit 2015 &rarr;</span>
+          <div class="era-body">
+            <h2 class="era-name">Make it fancy</h2>
+            <p class="era-desc">In 2015, I started to play around more with transitions and distinct visual elements. I built this version with Pure CSS and had a lot of fun getting the smooth scrolling between sections to feel just right.</p>
+            <span class="era-cta"><span class="era-cta-label">Visit 2015</span><span class="era-arrow" aria-hidden="true">&rarr;</span></span>
           </div>
         </a>
       </li>
+
       <li class="era">
         <a class="era-link" href="2016/">
           <img class="era-thumb" src="thumbs/2016.jpg?v=2" alt="The 2016 site: my name over a darkened Las Vegas street photo" width="800" height="500" loading="lazy" />
-          <div>
-            <h2 class="era-year">2016</h2>
-            <p class="era-name">Hackathon era</p>
-            <p class="era-desc">Mostly the same layout as 2015, but with more content from my activities in LA, like write-ups from all the hackathons I was going to at the time.</p>
-            <span class="era-cta">Visit 2016 &rarr;</span>
+          <div class="era-body">
+            <h2 class="era-name">Parallax everything</h2>
+            <p class="era-desc">I remember learning about parallax early on when making 2D games, and by 2016 my love for it was on full display here. I also got some fancy loading and transition effects going, plus added a bunch of hackathon info.</p>
+            <span class="era-cta"><span class="era-cta-label">Visit 2016</span><span class="era-arrow" aria-hidden="true">&rarr;</span></span>
           </div>
         </a>
       </li>
+
       <li class="era">
         <a class="era-link" href="2017/">
           <img class="era-thumb" src="thumbs/2017.jpg?v=2" alt="The 2017 site: a dark header, green banner, and a photo of me in a Japanese garden" width="800" height="500" loading="lazy" />
-          <div>
-            <h2 class="era-year">2017</h2>
-            <p class="era-name">The long run</p>
-            <p class="era-desc">Yet another complete redesign of my site, when I decided that I wanted a whole page dedicated to each of my projects so I could showcase more. This one lasted the longest, staying up for almost a decade before I finally redesigned it in 2026.</p>
-            <span class="era-cta">Visit 2017 &rarr;</span>
+          <div class="era-body">
+            <h2 class="era-name">The long haul</h2>
+            <p class="era-desc">Another year, another complete redesign in 2017. I decided that I wanted a whole page dedicated to each of my projects. This one lasted the longest, staying up for almost a decade before I finally redesigned it in 2026.</p>
+            <span class="era-cta"><span class="era-cta-label">Visit 2017</span><span class="era-arrow" aria-hidden="true">&rarr;</span></span>
           </div>
         </a>
       </li>
+
       <li class="era is-current">
         <a class="era-link" href="/">
           <img class="era-thumb" src="thumbs/2026.jpg?v=2" alt="The current site" width="800" height="500" loading="lazy" />
-          <div>
-            <h2 class="era-year">2026</h2>
-            <p class="era-name">You are here</p>
-            <p class="era-desc">The current version of my site, and where you just came from.</p>
-            <span class="era-cta">Back to the present &rarr;</span>
+          <div class="era-body">
+            <h2 class="era-name">The present</h2>
+            <p class="era-desc">The current 2026 version of my site, and where you just came from.</p>
+            <span class="era-cta"><span class="era-cta-label">Back to the present</span><span class="era-arrow" aria-hidden="true">&rarr;</span></span>
           </div>
         </a>
       </li>
     </ol>
-
-    <p class="tunnel-footer">A few of my old projects were Unity web games that modern browsers can&rsquo;t run anymore, so they&rsquo;re <a href="lost-to-time.html">lost to time</a> for now. I&rsquo;m hoping to bring them back someday!</p>
   </main>
 </body>
 </html>
